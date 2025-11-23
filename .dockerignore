@@ -1,0 +1,12 @@
+.env
+.git
+.gitignore
+README.md
+*.md
+.DS_Store
+node_modules
+__pycache__
+*.pyc
+
+
+
